@@ -1,0 +1,14 @@
+# Python environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Word / Office lock files and macOS clutter
+~$*
+.DS_Store
+
+# Editor tooling, not part of the project
+.github/modernize/
+
+# Lecture slides stay local (everyone has them on Spectrum)
+lecture slide/

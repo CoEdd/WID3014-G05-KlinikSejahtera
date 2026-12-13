@@ -1,0 +1,22 @@
+column,type,description
+appointment_id,string,Unique appointment reference.
+patient_id,string,Pseudonymised patient identifier. A patient can have many appointments.
+booking_datetime,datetime,When the appointment was booked.
+appointment_datetime,datetime,Scheduled start of the appointment.
+lead_time_days,integer,Days between booking and the appointment.
+clinic_branch,category,Branch where the appointment is held.
+specialty,category,Service booked.
+age,number,"Patient age in years, from the patient registration record."
+gender,category,Patient gender as registered (F/M).
+distance_km,number,"Distance from the registered home address to the branch, in km."
+payment_type,category,"How the visit is paid: self_pay, panel_insurer or gov_subsidy."
+booking_channel,category,"Channel used to book: app, phone, walk_in or web."
+sms_reminder_sent,0/1,1 if an SMS reminder was sent 24 hours before the appointment.
+rain_mm,number,"Rainfall recorded at the branch on the appointment day, in mm."
+is_school_holiday,0/1,1 if the appointment falls in a school holiday period.
+prior_appointments,integer,Number of earlier appointments for this patient in the records.
+prior_noshows,integer,Number of earlier appointments this patient did not attend.
+consultation_minutes,number,"Length of the consultation recorded in the clinical notes system, in minutes."
+no_show,0/1 (TARGET),1 if the patient did not attend the appointment.
+label_source,category,System that recorded attendance: frontdesk_manual (marked by reception staff) or kiosk_auto (self check-in kiosk sync).
+patient_noshow_rate_12m,number,"Patient's no-show rate, computed by the analytics team on 1 Oct 2026 from all Oct 2025 to Sep 2026 records."
