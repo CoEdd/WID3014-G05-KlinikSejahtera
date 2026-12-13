@@ -16,3 +16,6 @@ lecture slide/
 # Report files (PDF / Word) in the top folder stay local; shared through the group chat instead
 /*.pdf
 /*.docx
+
+# Duplicate of 01_Student_Release/WID3014_GroupProject_StarterNotebook.ipynb
+/WID3014_GroupProject_StarterNotebook.ipynb

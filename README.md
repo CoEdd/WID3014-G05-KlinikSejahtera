@@ -9,7 +9,6 @@
 | `WID3014_G05_EvidenceNotebook.ipynb` | **The group notebook.** Everyone works in this file. |
 | `G05_Drop1/` | Drop 1 data: history, audit sample, data dictionary, README |
 | `01_Student_Release/` | Original course release files (brief, template, starter notebook, reflection form) |
-| `WID3014_GroupProject_StarterNotebook.ipynb` | Untouched starter notebook, for reference |
 
 Report drafts (dossier, Data Issues Register) are shared in the group chat, not in this repo.
 
