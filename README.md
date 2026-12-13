@@ -18,8 +18,8 @@ Report drafts (dossier, Data Issues Register) are shared in the group chat, not 
 |---|---|---|
 | Ch 1 problem framing | Person 1 | Draft in progress |
 | Notebook A (data audit) + B0 (cleaning) + Ch 2 + Register | Person 2 | A and B0 done; Ch 2 next |
-| Notebook B1 to B3 (features, leakage, splits) + Ch 3 | Person 3 | **Next** |
-| Notebook C1, C2 (baselines, models, threshold) + Ch 4 | Person 4 | Waiting |
+| Notebook B1 to B3 (features, leakage, splits) + Ch 3 | Person 3 | B1 To B3 done; Ch 03 |
+| Notebook C1, C2 (baselines, models, threshold) + Ch 4 | Person 4 | **Next** |
 | Notebook C3, C4 (slices, tests) + full notebook run | Person 5 | Waiting |
 
 Read the **B0 hand-off notes** (the markdown cell right after B0 in the notebook) before starting Part B. In short:
