@@ -23,10 +23,10 @@ Report drafts (dossier, Data Issues Register) are shared in the group chat, not 
 | Notebook C3, C4 (slices, tests) + full notebook run | Person 5 | Waiting |
 
 Read the **B0 hand-off notes** (the markdown cell right after B0 in the notebook) before starting Part B. In short:
-- train with `sample_weight=df['_label_weight']` (noisy kiosk labels, I-05);
-- also report metrics on rows where `df['_label_trusted']` is True;
+- kiosk labels were corrected using the consultation records (I-05, Notebook A14), so no sample weights are needed;
+- `consultation_minutes` now decides the label, so it must never be a feature;
 - columns starting with `_` are helpers, never features;
-- the no-show rate after fixing labels is about 16.2%, not 19.1% (Notebook A11).
+- the no-show rate after cleaning is 16.4%, not 19.1% (Notebook B0).
 
 ## How to run
 
