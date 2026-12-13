@@ -12,3 +12,7 @@ __pycache__/
 
 # Lecture slides stay local (everyone has them on Spectrum)
 lecture slide/
+
+# Report files (PDF / Word) in the top folder stay local; shared through the group chat instead
+/*.pdf
+/*.docx
